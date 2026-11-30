@@ -1,8 +1,8 @@
 {
- "at": "2026-11-30T01:17:48Z",
+ "at": "2026-11-30T09:58:59Z",
  "fullAt": "2026-11-30T01:17:48Z",
  "menuMonth": {},
- "mode": "full",
+ "mode": "incremental",
  "rest": {
   "000001": {
    "m10384_like": 3
