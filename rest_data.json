@@ -60150,7 +60150,7 @@
     "disabled": 5
    },
    "tags": {
-    "shower": true,
+    "shower": false,
     "sleep": true,
     "laundry": true,
     "lounge": true,
@@ -60160,10 +60160,6 @@
    },
    "facilities": {
     "수면실": {
-     "time": "00:00~24:00",
-     "desc": "화물차라운지"
-    },
-    "샤워실": {
      "time": "00:00~24:00",
      "desc": "화물차라운지"
     },
@@ -88733,6 +88729,6 @@
    "total": 1
   }
  ],
- "version": "47a141e18250",
- "builtAt": "2026-11-29 07:09"
+ "version": "9b664f3321ec",
+ "builtAt": "2026-12-12 18:35"
 }
